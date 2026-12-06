@@ -1,10 +1,22 @@
-![WAR ROOM banner](banner-github.png)
+<p align="center">
+  <img src="docs/assets/banner-github.png" alt="WAR ROOM banner" width="100%">
+</p>
 
 <p align="center">
-  <a href="https://edy075.github.io/WAR_ROOM/"><img src="https://img.shields.io/badge/Open%20on-GitHub%20Pages-c9a84c?style=for-the-badge&logo=githubpages&logoColor=white" alt="Abrir site no GitHub Pages"></a>
-  <a href="https://github.com/EDY075/WAR_ROOM/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Tag%20anterior-v1.1.0-171717?style=for-the-badge&logo=github&logoColor=white" alt="Tag anterior v1.1.0"></a>
-  <img src="https://img.shields.io/badge/17-CTI%20Dossiers-c9a84c?style=for-the-badge" alt="17 CTI dossiers">
-  <img src="https://img.shields.io/badge/Static-HTML%20%2B%20CSS%20%2B%20JavaScript-171717?style=for-the-badge" alt="Static web stack">
+  <a href="https://edy-war-room.edy-scanurl-family-worker.workers.dev/"><img src="https://img.shields.io/badge/Live-Cloudflare%20Workers%20(6%2F6)-f38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Abrir na borda Cloudflare 6/6"></a>
+  <a href="https://edy-appsec-workbench.edy-scanurl-family-worker.workers.dev/?tab=fleet"><img src="https://edy-appsec-fleet.edy-scanurl-family-worker.workers.dev/badge/site.svg?id=war-room" alt="Status Ao Vivo WAR ROOM"></a>
+  <a href="https://edy075.github.io/WAR_ROOM/"><img src="https://img.shields.io/badge/Espelho-GitHub%20Pages-c9a84c?style=flat-square&logo=githubpages&logoColor=white" alt="Abrir site no GitHub Pages"></a>
+  <a href="https://github.com/EDY075/WAR_ROOM/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Release-v1.1.0-171717?style=flat-square&logo=github&logoColor=white" alt="Tag anterior v1.1.0"></a>
+  <img src="https://img.shields.io/badge/17-CTI%20Dossiers-c9a84c?style=flat-square" alt="17 CTI dossiers">
+  <img src="https://img.shields.io/badge/Static-HTML%20%2B%20CSS%20%2B%20JavaScript-171717?style=flat-square" alt="Static web stack">
+</p>
+
+<p align="center">
+  <a href="https://edy-war-room.edy-scanurl-family-worker.workers.dev/"><strong>Abrir Cloudflare 6/6 →</strong></a> ·
+  <a href="https://edy075.github.io/WAR_ROOM/">Espelho GitHub Pages</a> ·
+  <a href="#apresentação-em-vídeo">Demonstração</a> ·
+  <a href="#arquitetura-e-fluxo">Arquitetura</a> ·
+  <a href="docs/README.md">Documentação</a>
 </p>
 
 # WAR ROOM
@@ -20,6 +32,12 @@ Explore a experiência completa em [edy075.github.io/WAR_ROOM](https://edy075.gi
 ## Apresentação em vídeo
 
 https://github.com/user-attachments/assets/4932ef74-2dba-456a-b319-547a2b02a87d
+
+### Prévia dos dossiês em movimento
+
+<p align="center">
+  <img src="docs/assets/war-room-tour.gif" alt="Tour animado pelos dossiês do WAR ROOM — Stuxnet, SolarWinds, Volt Typhoon e Propagação" width="880">
+</p>
 
 ## Nova entrada e materiais de divulgação
 
@@ -96,6 +114,18 @@ Os dossiês cobrem incidentes como Morris Worm, Melissa, ILOVEYOU, Estônia 2007
 
 As referências são apresentadas como inteligência pública, com atribuições e indicadores tratados com contexto e créditos em [assets/images/CREDITS.md](assets/images/CREDITS.md).
 
+## Arquitetura e fluxo
+
+```mermaid
+flowchart LR
+  IN["Entrada Galáxia (index.html · Canvas/SVG)"] --> CTR["Intelligence Center (Global Search + Filtros)"]
+  CTR --> DOSS["17 Dossiês CTI (6 Capítulos cada)"]
+  DOSS --> MAP["Cartografia & Cronologia Sincronizadas"]
+  DOSS --> EXP["Exploradores MITRE ATT&CK · APT · IOC"]
+  DOSS -. "sob demanda" .-> NAR["102 Áudios MP3 + Legendas VTT"]
+  IN --> HOST["Cloudflare Workers (6/6 Headers) + Espelho GitHub Pages"]
+```
+
 ## Tecnologias
 
 - HTML5, CSS3 e JavaScript nativo.
@@ -140,7 +170,7 @@ Depois acesse `http://127.0.0.1:4173/`.
 
 ## Acessar online
 
-A versão publicada está disponível em [edy075.github.io/WAR_ROOM](https://edy075.github.io/WAR_ROOM/).
+A versão publicada está disponível na borda Cloudflare com `6/6` security headers em [edy-war-room.edy-scanurl-family-worker.workers.dev](https://edy-war-room.edy-scanurl-family-worker.workers.dev/) e no espelho [edy075.github.io/WAR_ROOM](https://edy075.github.io/WAR_ROOM/).
 
 Verificação local:
 
@@ -150,6 +180,18 @@ node tests/verify-final-consistency.mjs
 node tests/verify-portfolio-readme.mjs
 node tests/verify-cti-evolution.mjs
 ```
+
+## Documentação organizada
+
+| Documento | Conteúdo |
+| --- | --- |
+| [docs/README.md](docs/README.md) | Índice completo da documentação em `docs/` |
+| [docs/RELEASE_AUDIT_v1.1.0.md](docs/RELEASE_AUDIT_v1.1.0.md) | Resumo público da auditoria `v1.1.0` |
+| [docs/ENTRANCE_VALIDATION.md](docs/ENTRANCE_VALIDATION.md) | Validação da entrada e galáxia |
+| [docs/EXPERIENCE_VALIDATION.md](docs/EXPERIENCE_VALIDATION.md) | Validação dos 17 dossiês e acessibilidade |
+| [docs/NARRATION_PRODUCTION.md](docs/NARRATION_PRODUCTION.md) | Produção e verificação dos áudios |
+| [assets/images/CREDITS.md](assets/images/CREDITS.md) | Créditos de imagens e referências |
+| [LICENSE](LICENSE) | Licença MIT |
 
 ## Licença
 

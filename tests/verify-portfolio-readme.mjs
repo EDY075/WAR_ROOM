@@ -5,7 +5,7 @@ import { join } from "node:path";
 const root = process.cwd();
 const readme = readFileSync(join(root, "README.md"), "utf8");
 const requiredLocalAssets = [
-  "banner-github.png",
+  "docs/assets/banner-github.png",
   "assets/screenshots/cti-hero.png",
   "assets/screenshots/cti-header-experience.png",
   "assets/screenshots/cti-mobile.png",
