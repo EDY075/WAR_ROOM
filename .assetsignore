@@ -1,0 +1,17 @@
+.git
+.gitignore
+.wrangler
+.assetsignore
+wrangler.jsonc
+.ai/
+docs/
+episodes/
+scripts/
+tests/
+assets/screenshots/
+assets/media/war-room-launch-2026/
+*.zip
+banner-github.png
+README.md
+CHANGELOG.md
+LICENSE

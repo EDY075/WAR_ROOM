@@ -1,0 +1,9 @@
+{
+  "name": "edy-war-room",
+  "account_id": "51c3431abd7f5db07a7c1d28c6278d5b",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./"
+  }
+}
